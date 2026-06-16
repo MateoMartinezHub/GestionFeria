@@ -1,12 +1,7 @@
 package com.feria.modelos;
-
 import com.feria.modelos.descuento.DescuentoEstrategia;
-
 import com.feria.utils.Money;
-
 import java.time.LocalDate;
-import java.util.ArrayList;
-import java.util.List;
 
 public class Venta {
 
