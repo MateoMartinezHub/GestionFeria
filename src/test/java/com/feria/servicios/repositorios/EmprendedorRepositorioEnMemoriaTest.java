@@ -74,6 +74,7 @@ public class EmprendedorRepositorioEnMemoriaTest {
 
         assertAll(
                 () -> assertEquals(1, emprendedorRepositorio.cantidad()),
+                () -> assertTrue(guardado.isPresent()),
                 () -> assertEquals(1, guardado.get().sizeProductos()),
                 () -> assertEquals("B", guardado.get().encontrarProducto("B").getNombre())
         );
